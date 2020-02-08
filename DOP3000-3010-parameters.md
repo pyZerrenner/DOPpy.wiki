@@ -1,9 +1,22 @@
 This page (will) list the available parameter names for the DOP3000 parameter class.
 The parameter description is taken from the DOP3000 user manual.
-Some parameter values might be adjusted to meaningful/human readable values.
+Some parameter values are adjusted to meaningful/human readable values.
 
-| Description| Parameter string | 
-|----------|------------------|
+# General Parameter
+
+| Description | Parameter string | 
+|-------------|------------------|
+| File version | `'version'`|
+| File comment| `'comment'`|
+| Hardware information | `'hardware'`|
+
+# Channel-specific Parameter
+
+These parameters exist for each of the 10 channels (even for the DOP3000). They are differentiated by the prefix `'ch<n>_'`, where `<n>` is the channel number. For example, the emitting frequency for channel 3 is `'ch3_emitFreq'`. The DOP3000 and the front input of the DOP3010 always use channel 1.
+
+| Description | Parameter name | 
+|-------------|------------------|
+| TGC amplification values | `'tcg'` | 
 | Emitting frequency in kHz | `'emitFreq'` | 
 | assisted Mode: 1 if true | `'assistMode'` |
 | User Depth in mm | `'userDepth'` |
@@ -35,7 +48,7 @@ Some parameter values might be adjusted to meaningful/human readable values.
 | Overall gain 0: 0db 1:6dB, 2:14 dB, 3:20dB | `'gainOverall'` |
 | 0: acquisition rate 6 MHz, 1: 12 or 40 MHz | `'aquisitionRate'` |
 | internal use | `'_internal_1'` |
-| [Type of measurements](https://github.com/pyZerrenner/DOPpy/wiki/DOP3000-3010-parameters#type-of-measurements) | `'profileType'` |
+| [Type of measurements](#type-of-measurements) | `'profileType'` |
 | Display: 0 horizontal 1: vertical | `'display'` |
 | Max number of profiles in a block | `'profileNmax'` |
 | Trigger mode: If set external trigger mode | `'triggerExternal'` |
@@ -148,7 +161,7 @@ Some parameter values might be adjusted to meaningful/human readable values.
 | UDV 2D/3D simulation, Shift TR2 | `'udv2d3dsim_tr2Shift'` |
 | UDV 2D/3D simulation, Shift TR3 | `'udv2d3dsim_tr3Shift'` |
 | UDV 2D/3D simulation, Adapt PRF | `'udv2d3dsim_prfAdapt'` |
-| [Flow rate unit](https://github.com/pyZerrenner/DOPpy/wiki/DOP3000-3010-parameters#flow-rate-unit) | `'flowRateUnit'` |
+| [Flow rate unit](#flow-rate-unit) | `'flowRateUnit'` |
 | Flow rate scale | `'flowRateScale'` |
 | Auto Correct Aliasing Control word 1 | `'aliasAutorCorr1'` |
 | Auto Correct Aliasing Control word 2 | `'aliasAutorCorr2'` |
