@@ -35,7 +35,7 @@ Some parameter values might be adjusted to meaningful/human readable values.
 | Overall gain 0: 0db 1:6dB, 2:14 dB, 3:20dB | `'gainOverall'` |
 | 0: acquisition rate 6 MHz, 1: 12 or 40 MHz | `'aquisitionRate'` |
 | internal use | `'_internal_1'` |
-| [Type of measurements](https://github.com/pyZerrenner/DOPpy/wiki/_new#type-of-measurements) | `'profileType'` |
+| [Type of measurements](https://github.com/pyZerrenner/DOPpy/wiki/DOP3000-3010-parameters#type-of-measurements) | `'profileType'` |
 | Display: 0 horizontal 1: vertical | `'display'` |
 | Max number of profiles in a block | `'profileNmax'` |
 | Trigger mode: If set external trigger mode | `'triggerExternal'` |
@@ -148,7 +148,7 @@ Some parameter values might be adjusted to meaningful/human readable values.
 | UDV 2D/3D simulation, Shift TR2 | `'udv2d3dsim_tr2Shift'` |
 | UDV 2D/3D simulation, Shift TR3 | `'udv2d3dsim_tr3Shift'` |
 | UDV 2D/3D simulation, Adapt PRF | `'udv2d3dsim_prfAdapt'` |
-| [Flow rate unit](https://github.com/pyZerrenner/DOPpy/wiki/_new#flow-rate-unit) | `'flowRateUnit'` |
+| [Flow rate unit](https://github.com/pyZerrenner/DOPpy/wiki/DOP3000-3010-parameters#flow-rate-unit) | `'flowRateUnit'` |
 | Flow rate scale | `'flowRateScale'` |
 | Auto Correct Aliasing Control word 1 | `'aliasAutorCorr1'` |
 | Auto Correct Aliasing Control word 2 | `'aliasAutorCorr2'` |
